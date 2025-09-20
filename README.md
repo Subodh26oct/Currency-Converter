@@ -25,25 +25,7 @@ A modern, responsive currency converter application built with React and Vite. T
 - Node.js (version 20.19.0 or higher, or version 22.12.0 or higher)
 - npm or yarn package manager
 
-### Installation
 
-1. Clone the repository:
-```bash
-git clone <your-repository-url>
-cd 06currencygenerator
-```
-
-2. Install dependencies:
-```bash
-npm install
-```
-
-3. Start the development server:
-```bash
-npm run dev
-```
-
-4. Open your browser and navigate to the local development URL (typically `http://localhost:5173`)
 
 ## Available Scripts
 
